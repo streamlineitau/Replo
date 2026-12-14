@@ -1,8 +1,5 @@
-<img width="2560" height="1280" alt="Replo · GitHub banner 1280×640" src="https://github.com/user-attachments/assets/ff938d3a-fabb-4573-8835-2e2673796b17" />
-
-
 <p align="center">
-  <img src="images/banner.png" alt="Replo: record your mouse and keyboard, play it back with one key" width="100%">
+  <img width="2560" height="1280" alt="Replo · GitHub banner 1280×640" src="https://github.com/user-attachments/assets/ff938d3a-fabb-4573-8835-2e2673796b17" />
 </p>
 
 # Replo
