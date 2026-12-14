@@ -1,3 +1,6 @@
+<img width="2560" height="1280" alt="Replo · GitHub banner 1280×640" src="https://github.com/user-attachments/assets/ff938d3a-fabb-4573-8835-2e2673796b17" />
+
+
 <p align="center">
   <img src="images/banner.png" alt="Replo: record your mouse and keyboard, play it back with one key" width="100%">
 </p>
@@ -50,4 +53,4 @@ Your current recording is kept automatically and is still there the next time yo
 Replo is free to use, but it is not open source. You may not copy, change or redistribute it. See
 [LICENSE.md](LICENSE.md).
 
-© 2026 Streamline Information Technology Pty Ltd. All rights reserved.
+© 2026 Streamline Information Technology Pty Ltd.
